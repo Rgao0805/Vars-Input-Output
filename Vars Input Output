@@ -1,0 +1,111 @@
+# Topic(s): Program - Input -> Processing -> Output
+################ Variables ################
+''' variable types: string, char(*), int, (true/false)boolean or bool, double/float, objects(*)
+- python uses string even for chars
+- benefits: simpler syntax, no type declaration
+- downsides: confusion on what type you are working with, more type coercion
+'''
+a = 5 # int or integer
+b = 6
+c = a + b # variables can be assigned an expression
+d = 5.5 # float or double
+c = -5.5 # negatives
+
+# strings - "string of characters": letters, words, phrases etc.
+name = "Rob"
+letter = 'G' # can use single quotes or double quotes
+empty_string = "" # empty string
+# boolean - stores True or False; Won't use until later for decision-making
+is_monday = False
+is_correct = True
+################ Operations ################
+sum = a + b
+product = a * b
+quotient = a / b # float division 4/3 = 1.3333
+int_quotient = a // b # whole number answer - 4 // 3 = 1 NOT ROUNDING
+expo = a**2 # a^2; a raised to the power of 2
+################ Calculations and Precedence ################
+distance_in_miles = 12
+distance_in_km = distance_in_miles * 1.61
+sum = 2 + 3
+expression = 5 * 4 + 5
+expression_paren = 5 * (4+5)
+################ Comments and Constants ################
+
+# this is a single line comment
+# another comment
+'''
+This is
+a multi-line comment
+'''
+UNIT_COST = 46 # $ -  USD
+PI = 3.14
+# char letter = 'a' ->
+# "a"
+# string letter = "a"
+################ Print Function ################
+#ignore code below
+input("="*5+"Press enter to see Print function code"+"="*5)
+#ignore code above
+print("Semester")
+print("Spring 2024")
+unit_cost = 46
+units = 12
+cost = units * unit_cost
+print("Units:", units, "Cost per unit:", unit_cost, "Total cost:$", cost)
+
+################ Input Function ################
+#ignore code below
+input("="*5+"Press enter to see input function code"+"="*5)
+#ignore code above
+#pause code above
+'''
+- function is input( PROMPT ) - PROMPT is your string you wish user to see before
+entering info
+- user must hit enter after typing info
+- returns string by default
+- must typecast into number if appropriate
+'''
+
+print("---------------------------------------")
+name = input("Please enter your name:")
+print("Hello, " + name, "!")
+pet_count = int(input("So, " + name + ", how many pets do you have?"))
+print("So, you have ", pet_count, "pets.")
+# Must cast value to int otherwise stores as a string "{number}"
+
+################ Strings and Formatted Output ################
+#ignore code below
+input("="*5+"Press enter to see strings and formatted output code"+"="*5)
+#ignore code above
+'''
+strings - string(connection) of characters. Can be 0+ characters. Yes, an empty string is a thing.
+f-strings - formatted strings. Let us add in-place formatting, substitution to our strings, and therefore our outputs.
+ '''
+num = 65.967 # 5 -> 5.000
+print("The total is: ", num)
+print(f'The number is {num:12,.2f}') # 12 - width, comma - 1,000, period - show decimal
+# different alignments
+print(f'{num:<20.2f}') # left
+print(f'{num:>20.2f}') # right
+print(f'{num:^20.2f}') # center
+# format function, older way to do same thing. Might see in older python code
+print("{:^20.2f}".format(num))
+
+#### Pseudocode - fake code. Think of it as a plan ####
+#ignore code below
+input("="*5+"Press enter to see pseudocode code"+"="*5)
+#ignore code above
+''' Algorithm
+PROMPT user "Enter your name"
+INPUT name
+PROMPT user "How many units are you taking?"
+INPUT units
+CALC cost = units * unit_cost
+OUTPUT "Your tuition for units will be $" + cost
+'''
+# implementation
+name = input("Enter your name:")
+units = int(input("How many units are you taking?: "))
+cost = units * UNIT_COST
+print(f"Your tuition for {units} units will be ${cost}.")
